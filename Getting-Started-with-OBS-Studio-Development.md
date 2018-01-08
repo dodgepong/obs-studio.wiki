@@ -28,7 +28,7 @@ Our developer community is always helpful to new developers wanting to get their
 
 * IRC: [#obs-dev on Quakenet](http://webchat.quakenet.org/?channels=obs-dev)
     * We also have #obsproject on Freenode, though it isn't as well-populated.
-* Discord: [https://discord.gg/obsproject](https://discord.gg/obsproject)
+* Discord: [https://discord.gg/obsproject](https://discord.gg/7hSSeQB)
 
 ## A quick note about licensing
 
